@@ -10,8 +10,8 @@
   <link rel="stylesheet" href="src/style.css" />
 </head>
 
-<body>
-  <header class="bg-gray-400 px-12 py-4 mb-0 sticky top-0">
+<body  id="MainContent">
+  <header class="bg-gray-400 px-12 py-4 mb-0 sticky top-0" >
     <div class="mx-auto max-w-7xl flex items-center gap-8">
       <a class="text-white text-center items-center flex h-14 w-14" href="#MainContent">
         <p class="text-3xl bg-black rounded-full h-14 w-14 items-center p-1 py-2">
@@ -47,9 +47,10 @@
   </header>
 
 
-  <main class="max-w-7xl space-y-16 bg-black min-h-screen 
+  <main class="max-w-7xl space-y-16 bg-sky-800 min-h-screen
              mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-16">
-    <article class="border border-gray-400 rounded-xl shadow overflow-hidden">
+    <span id="About"></span>
+    <article class="border border-gray-400 rounded-xl w-80 mx-auto shadow overflow-hidden">
       <header class="bg-gray-400 text-white w-full text-center">
         <h1 class="text-3xl text-black p-4">
           Hello!
@@ -58,28 +59,52 @@
       <section class="bg-gray-200 space-y-4 p-4 text-center">
         <section class="space-y-4 p-4">
           <p>
-            Welcome to Konrad Krzyzkowiak's Profile.
+            Welcome to <br> <b>Konrad Krzyzkowiak's</b>  <br> Profile.
           </p>
         </section>
-        <span id="About"></span>
+
       </section>
     </article>
-    <article class="border border-gray-400 rounded-xl shadow overflow-hidden">
+    <span id="Skills"></span>
+    <article class="border border-gray-400 rounded-xl overflow-hidden">
       <header class="bg-gray-400 text-white w-full text-center">
         <h1 class="text-3xl text-black p-4">
           Skills
         </h1>
       </header>
-      <section class="bg-gray-200 space-y-4 p-4 text-center">
-        <section class="space-y-4 p-4">
-          <p>
-            
-          </p>
-        </section>
-        <span id="Skills"></span>
+      <section class="bg-gray-200 space-y-4 p-4 text-center flex">
+          <section class="w-1/3 p-2">
+            <div class="w-40 h-40 border rounded-full overflow-hidden m-auto">
+              <img src="assets/project_manager.jpg" class="size-full" alt="Project manager image"/>
+            </div>
+            <p><b>Project Management</b></p>
+            <p>PRINCE2</p>
+            <p>Agile</p>
+            <p>Change Management</p>
+          </section>
+          <section class=" w-1/3 p-2">
+            <div class="w-40 h-40 border rounded-full overflow-hidden m-auto">
+              <img src="assets/programming.jpeg" class="size-full" alt="Python logo" />
+            </div>
+            <p><b>Programming</b></p>
+            <p>Python</p>
+            <p>C#</p>
+            <p>JS</p>
+          </section>
+          <section class=" w-1/3 p-2">
+            <div class="w-40 h-40 border rounded-full overflow-hidden m-auto">
+              <img src="assets/languages.png" class="size-full" alt="Multilingualism"/>
+            </div>
+            <p><b>Multilingual</b></p>
+            <p>Polish - Native</p>
+            <p>English - IELTS 8</p>
+            <p>Japanese - Duolingo 60</p>
+          </section>
+
       </section>
     </article>
-    <article class="border border-gray-400 rounded-xl shadow overflow-hidden">
+
+    <article class="border border-gray-400 rounded-xl overflow-hidden">
       <header class="bg-gray-400 text-white w-full text-center">
         <h1 class="text-3xl text-black p-4">
           Projects
@@ -132,10 +157,25 @@
         </h1>
       </header>
       <section class="bg-gray-200 space-y-4 p-4 text-center">
-        <section class="space-y-4 p-4">
-          <p>
-            
-          </p>
+        <section class="space-y-4 p-4 flex m-auto">
+          <section class=" w-1/3 p-2 ">
+            <div class="w-40 h-40 border rounded-full overflow-hidden m-auto">
+              <img src="assets/UG.png" class="size-full" alt="University of Gdansk"/>
+            </div>
+            <p>Bachelor's Degree<br>Teaching English</p>
+          </section>
+          <section class=" w-1/3 p-2">
+            <div class="w-40 h-40 border rounded-full overflow-hidden m-auto">
+              <img src="assets/UG.png" class="size-full" alt="University of Gdansk"/>
+            </div>
+            <p>Master's Degree<br>International Management</p>
+          </section>
+          <section class=" w-1/3 p-2">
+            <div class="w-40 h-40 border rounded-full overflow-hidden m-auto">
+              <img src="assets/tafe.png" class="size-full" alt="TAFE"/>
+            </div>
+            <p>Certificate IV<br>IT - Programming</p>
+          </section>
         </section>
         <span id="Education"></span>
       </section>
